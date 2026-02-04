@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Wallpapers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="logo.png">
+</head>
+<body>
+
+    <div id="age-overlay" class="overlay">
+        <div class="modal">
+            <img src="logo.png" class="modal-logo">
+            <h2>AGE RESTRICTED</h2>
+            <p>This app contains 18+ content. Are you over 18?</p>
+            <button onclick="enterSite()">YES, I AM 18+</button>
+            <button onclick="exitSite()" class="exit-btn">NO, EXIT</button>
+        </div>
+    </div>
+
+    <header>
+        <img src="logo.png" alt="Logo" class="app-logo">
+        <h1>QHD Wallpapers</h1>
+    </header>
+
+    <div id="main-container">
+        <p id="loading-text">Fetching Premium Content...</p>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+</body>
+</html>

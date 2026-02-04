@@ -1,0 +1,20 @@
+body { font-family: 'Segoe UI', sans-serif; background: #050505; color: #fff; margin: 0; }
+header { padding: 15px; text-align: center; background: #111; border-bottom: 2px solid #ff4081; display: flex; flex-direction: column; align-items: center; position: sticky; top: 0; z-index: 100; }
+.app-logo { width: 50px; height: 50px; border-radius: 50%; border: 2px solid #ff4081; margin-bottom: 5px; }
+h1 { font-size: 1.2rem; margin: 0; color: #ff4081; letter-spacing: 1px; }
+h2 { margin: 20px 0 10px 15px; font-size: 1.1rem; color: #00d2ff; text-transform: uppercase; }
+
+.section-gallery { display: flex; overflow-x: auto; gap: 12px; padding: 0 15px 25px 15px; scroll-behavior: smooth; }
+.section-gallery::-webkit-scrollbar { display: none; }
+
+.img-card { min-width: 160px; height: 280px; background: #1a1a1a; border-radius: 15px; position: relative; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.5); }
+.img-card img { width: 100%; height: 100%; object-fit: cover; }
+
+.download-btn { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); background: #ff4081; color: #fff; text-decoration: none; padding: 6px 15px; border-radius: 20px; font-size: 0.7rem; font-weight: bold; }
+
+.overlay { position: fixed; inset: 0; background: #000; display: flex; align-items: center; justify-content: center; z-index: 9999; }
+.modal { background: #111; padding: 30px; border-radius: 20px; text-align: center; border: 1px solid #ff4081; width: 80%; }
+.modal-logo { width: 70px; border-radius: 50%; margin-bottom: 15px; }
+button { padding: 12px 20px; border: none; border-radius: 10px; background: #ff4081; color: #fff; font-weight: bold; cursor: pointer; }
+.exit-btn { background: #333; margin-left: 10px; }
+#loading-text { text-align: center; padding-top: 50px; color: #777; }
